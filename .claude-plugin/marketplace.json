@@ -1,0 +1,5 @@
+{
+  "name": "claude-mod-giao-dien",
+  "owner": { "name": "QuangDC" },
+  "plugins": [{ "name": "giao-dien", "source": "./" }]
+}
